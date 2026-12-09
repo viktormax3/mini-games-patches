@@ -1,3 +1,9 @@
+## [1.5.0-dev.1](https://github.com/viktormax3/mini-games-patches/compare/v1.4.2...v1.5.0-dev.1) (2026-12-09)
+
+### ✨ New Features
+
+* **colonyflow:** support v1.0.94 ([7263032](https://github.com/viktormax3/mini-games-patches/commit/72630323f953eff833f4e403f95432109cdb5924))
+
 ## 1.0.0-dev.1 (2026-12-09)
 
 ### ✨ New Features

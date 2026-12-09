@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0-dev.1",
+  "version": "1.5.0-dev.1",
   "patches": [
     {
       "name": "Bypass Force Update",
@@ -53,13 +53,13 @@
           "packageName": "com.abi.colony.flow",
           "name": "Colony Flow",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "APKS",
           "appIconColor": null,
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.0.76",
+              "version": "1.0.94",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -67,6 +67,13 @@
             },
             {
               "version": "1.0.78",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.76",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -251,13 +258,13 @@
           "packageName": "com.abi.colony.flow",
           "name": "Colony Flow",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "APKS",
           "appIconColor": null,
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.0.76",
+              "version": "1.0.94",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -265,6 +272,13 @@
             },
             {
               "version": "1.0.78",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.76",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -285,13 +299,13 @@
           "packageName": "com.abi.colony.flow",
           "name": "Colony Flow",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "APKS",
           "appIconColor": null,
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.0.76",
+              "version": "1.0.94",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -299,6 +313,13 @@
             },
             {
               "version": "1.0.78",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.76",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -401,13 +422,13 @@
           "packageName": "com.abi.colony.flow",
           "name": "Colony Flow",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "APKS",
           "appIconColor": null,
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.0.76",
+              "version": "1.0.94",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -415,6 +436,13 @@
             },
             {
               "version": "1.0.78",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.76",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -476,13 +504,13 @@
           "packageName": "com.abi.colony.flow",
           "name": "Colony Flow",
           "description": null,
-          "apkFileType": "APK",
+          "apkFileType": "APKS",
           "appIconColor": null,
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.0.76",
+              "version": "1.0.94",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -490,6 +518,13 @@
             },
             {
               "version": "1.0.78",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.0.76",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

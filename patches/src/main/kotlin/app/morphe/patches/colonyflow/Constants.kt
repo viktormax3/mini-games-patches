@@ -9,14 +9,17 @@ object Constants {
         Compatibility(
             name = "Colony Flow",
             packageName = "com.abi.colony.flow",
-            apkFileType = ApkFileType.APK,
+            apkFileType = ApkFileType.APKS,
             targets =
                 listOf(
                     AppTarget(
-                        version = "1.0.76",
+                        version = "1.0.94",
                     ),
                     AppTarget(
                         version = "1.0.78",
+                    ),
+                    AppTarget(
+                        version = "1.0.76",
                     ),
                 ),
         )

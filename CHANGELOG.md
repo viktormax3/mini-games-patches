@@ -1,3 +1,9 @@
+## [1.5.1-dev.1](https://github.com/viktormax3/mini-games-patches/compare/v1.5.0...v1.5.1-dev.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **colonyflow:** fix rewarded ad register clobbering, bypass pairip SignatureCheck, and harden manifest patch ([99ec7c3](https://github.com/viktormax3/mini-games-patches/commit/99ec7c312b946f173d62af71378c3e3316556613))
+
 ## [1.5.0](https://github.com/viktormax3/mini-games-patches/compare/v1.4.2...v1.5.0) (2026-12-09)
 
 ### ✨ New Features

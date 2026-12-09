@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.5.0** (`main`) · **14 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.5.1-dev.1** (`dev`) · **14 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -28,7 +28,7 @@
 
 | Patch | Details |
 |---|---|
-| **Bypass License Check &amp; Auto-Restore Save Data** | Bypasses pairip license check and automatically restores backup save data from external storage. |
+| **Bypass License Check &amp; Auto-Restore Save Data** | Bypasses pairip signature/license checks and automatically restores backup save data from external storage. |
 | **Disable Interstitial, App Open &amp; Banner Ads** | Bypasses interstitial, app-open and banner ads by intercepting readiness and show calls. |
 | **Fix Native Libs &amp; Disable Analytics** | Sets extractNativeLibs to true and adds metadata to disable Firebase/Google analytics. |
 | **Free In-App Purchases (IAP Bypass)** | Bypasses Google Play billing dialog and immediately simulates a successful purchase. |

@@ -2,8 +2,8 @@ package app.morphe.patches.colonyflow
 
 import app.morphe.patches.colonyflow.Constants.COMPATIBILITY_COLONY_FLOW
 import app.morphe.patcher.Fingerprint
-import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.patch
+import app.morphe.patcher.util.returnEarly
 
 private const val MAX_UNITY_AD_MANAGER = "Lcom/applovin/mediation/unity/MaxUnityAdManager;"
 
@@ -40,34 +40,9 @@ val adBlockPatch =
         compatibleWith(COMPATIBILITY_COLONY_FLOW)
 
         execute {
-            IsInterstitialReadyFingerprint.method.addInstructions(
-                0,
-                """
-                const/4 v0, 0x0
-                return v0
-                """.trimIndent(),
-            )
-
-            IsAppOpenAdReadyFingerprint.method.addInstructions(
-                0,
-                """
-                const/4 v0, 0x0
-                return v0
-                """.trimIndent(),
-            )
-
-            ShowBannerFingerprint.method.addInstructions(
-                0,
-                """
-                return-void
-                """.trimIndent(),
-            )
-
-            CreateAdViewFingerprint.method.addInstructions(
-                0,
-                """
-                return-void
-                """.trimIndent(),
-            )
+            IsInterstitialReadyFingerprint.method.returnEarly(false)
+            IsAppOpenAdReadyFingerprint.method.returnEarly(false)
+            ShowBannerFingerprint.method.returnEarly()
+            CreateAdViewFingerprint.method.returnEarly()
         }
     }

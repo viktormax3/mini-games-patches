@@ -13,7 +13,7 @@ Click the button below or manually add the repository URL in Morphe Manager: `ht
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.4.2](https://github.com/viktormax3/mini-games-patches/releases/tag/v1.4.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**14 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.1](https://github.com/viktormax3/mini-games-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**14 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|

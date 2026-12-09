@@ -4,7 +4,7 @@ import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.removeInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val GAME_HELPER = "Lcom/common/sdk/GameHelper;"
 private const val GAME_ACT_HELPER = "Lcom/common/game/GameActHelper;"
@@ -94,7 +94,7 @@ private const val INSTANT_GRANT_SMALI = """
 
 @Suppress("unused")
 val billingBypassPatch =
-    bytecodePatch(
+    patch(
         name = "Free In-App Purchases",
         description = "Bypasses Google Play billing and immediately grants purchased diamonds/packs.",
     ) {

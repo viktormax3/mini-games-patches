@@ -1,12 +1,13 @@
 package app.morphe.patches.cellsurvivor
 
 import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
-import app.morphe.patcher.patch.resourcePatch
+import app.morphe.patcher.patch.document
+import app.morphe.patcher.patch.patch
 import org.w3c.dom.Element
 
 @Suppress("unused")
 val manifestPatch =
-    resourcePatch(
+    patch(
         name = "Fix Native Libs, Debuggable & Cleanup",
         description = "Sets extractNativeLibs and debuggable to true, and removes PairIP LicenseActivity if present.",
     ) {

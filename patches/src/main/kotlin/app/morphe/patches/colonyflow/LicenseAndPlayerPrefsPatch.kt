@@ -3,7 +3,7 @@ package app.morphe.patches.colonyflow
 import app.morphe.patches.colonyflow.Constants.COMPATIBILITY_COLONY_FLOW
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val PAIRIP_LICENSE_CLIENT = "Lcom/pairip/licensecheck/LicenseClient;"
 
@@ -15,7 +15,7 @@ internal object LicenseClientCheckLicenseFingerprint : Fingerprint(
 
 @Suppress("unused")
 val licenseAndPrefsPatch =
-    bytecodePatch(
+    patch(
         name = "Bypass License Check & Auto-Restore Save Data",
         description = "Bypasses pairip license check and automatically restores backup save data from external storage.",
     ) {

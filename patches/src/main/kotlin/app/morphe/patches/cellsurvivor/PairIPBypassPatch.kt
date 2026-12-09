@@ -3,7 +3,7 @@ package app.morphe.patches.cellsurvivor
 import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val PAIRIP_LICENSE_CLIENT = "Lcom/pairip/licensecheck/LicenseClient;"
 
@@ -15,7 +15,7 @@ internal object LicenseClientCheckLicenseFingerprint : Fingerprint(
 
 @Suppress("unused")
 val pairIPBypassPatch =
-    bytecodePatch(
+    patch(
         name = "Bypass PairIP License Check",
         description = "Bypasses Google Play Integrity / PairIP license check.",
     ) {

@@ -3,7 +3,7 @@ package app.morphe.patches.colonyflow
 import app.morphe.patches.colonyflow.Constants.COMPATIBILITY_COLONY_FLOW
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val MAX_UNITY_AD_MANAGER = "Lcom/applovin/mediation/unity/MaxUnityAdManager;"
 
@@ -33,7 +33,7 @@ internal object CreateAdViewFingerprint : Fingerprint(
 
 @Suppress("unused")
 val adBlockPatch =
-    bytecodePatch(
+    patch(
         name = "Disable Interstitial, App Open & Banner Ads",
         description = "Bypasses interstitial, app-open and banner ads by intercepting readiness and show calls.",
     ) {

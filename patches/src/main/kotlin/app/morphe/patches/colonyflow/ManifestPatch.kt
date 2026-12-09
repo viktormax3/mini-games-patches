@@ -1,12 +1,13 @@
 package app.morphe.patches.colonyflow
 
 import app.morphe.patches.colonyflow.Constants.COMPATIBILITY_COLONY_FLOW
-import app.morphe.patcher.patch.resourcePatch
+import app.morphe.patcher.patch.document
+import app.morphe.patcher.patch.patch
 import org.w3c.dom.Element
 
 @Suppress("unused")
 val manifestPatch =
-    resourcePatch(
+    patch(
         name = "Fix Native Libs & Disable Analytics",
         description = "Sets extractNativeLibs to true and adds metadata to disable Firebase/Google analytics.",
     ) {

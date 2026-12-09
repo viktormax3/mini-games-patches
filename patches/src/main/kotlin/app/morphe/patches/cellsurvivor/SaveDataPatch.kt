@@ -4,7 +4,7 @@ import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.removeInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val GAME_ACT_HELPER = "Lcom/common/game/GameActHelper;"
 private const val GAME_ACT_HELPER_PULL_CALLBACK = "Lcom/common/game/GameActHelper$67;"
@@ -29,7 +29,7 @@ internal object PullCloudArchiveBatchCallbackFingerprint : Fingerprint(
 
 @Suppress("unused")
 val saveDataPatch =
-    bytecodePatch(
+    patch(
         name = "Save Data Backup & Restore",
         description = "Automatically backs up and restores save data from Android/media directory across installs.",
     ) {

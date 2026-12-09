@@ -1,11 +1,12 @@
 package app.morphe.patches.cellsurvivor
 
 import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
-import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patcher.patch.deleteResource
+import app.morphe.patcher.patch.patch
 
 @Suppress("unused")
 val dexoptCleanupPatch =
-    rawResourcePatch(
+    patch(
         name = "Cleanup Dexopt Profiles",
         description = "Removes baseline.prof to prevent ART installation checksum mismatch warnings.",
     ) {
@@ -13,8 +14,8 @@ val dexoptCleanupPatch =
 
         execute {
             try {
-                delete("assets/dexopt/baseline.prof", "Remove checksum mismatching baseline profile")
-                delete("assets/dexopt/baseline.profm", "Remove checksum mismatching baseline profile metadata")
+                deleteResource("assets/dexopt/baseline.prof")
+                deleteResource("assets/dexopt/baseline.profm")
             } catch (_: Exception) {
             }
         }

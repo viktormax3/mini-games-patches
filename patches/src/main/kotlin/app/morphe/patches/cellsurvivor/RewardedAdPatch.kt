@@ -3,7 +3,7 @@ package app.morphe.patches.cellsurvivor
 import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val ADS_MANAGER_HELPER = "Lcom/common/common/helper/AdsManagerHelper;"
 
@@ -33,7 +33,7 @@ internal object PlayVideoStaticFingerprint : Fingerprint(
 
 @Suppress("unused")
 val rewardedAdPatch =
-    bytecodePatch(
+    patch(
         name = "Instant Rewarded Ads",
         description = "Makes rewarded videos always ready and immediately grants rewards without playing ads.",
     ) {

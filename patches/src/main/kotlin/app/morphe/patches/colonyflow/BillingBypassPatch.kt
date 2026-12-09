@@ -3,7 +3,7 @@ package app.morphe.patches.colonyflow
 import app.morphe.patches.colonyflow.Constants.COMPATIBILITY_COLONY_FLOW
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
 
 private const val BILLING_CLIENT_IMPL = "Lcom/android/billingclient/api/BillingClientImpl;"
 
@@ -19,7 +19,7 @@ internal object LaunchBillingFlowFingerprint : Fingerprint(
 
 @Suppress("unused")
 val billingBypassPatch =
-    bytecodePatch(
+    patch(
         name = "Free In-App Purchases (IAP Bypass)",
         description = "Bypasses Google Play billing dialog and immediately simulates a successful purchase.",
     ) {

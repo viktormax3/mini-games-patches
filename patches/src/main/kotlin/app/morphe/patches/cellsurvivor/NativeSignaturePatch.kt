@@ -1,7 +1,8 @@
 package app.morphe.patches.cellsurvivor
 
 import app.morphe.patches.cellsurvivor.Constants.COMPATIBILITY_CELL_SURVIVOR
-import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patcher.patch.patch
+import app.morphe.patcher.patch.resourceFile
 import java.io.File
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -21,7 +22,7 @@ private val ARM32_PATCH = byteArrayOf(0x01, 0x20, 0x70, 0x47)
 
 @Suppress("unused")
 val nativeSignaturePatch =
-    rawResourcePatch(
+    patch(
         name = "Bypass Native Signature & Package Verification",
         description = "Patches libappJni.so so that CheckPackageName and CheckApkSign always return 1 (success).",
     ) {
@@ -30,7 +31,7 @@ val nativeSignaturePatch =
         execute {
             // Check arm64-v8a
             try {
-                val arm64File = get("lib/arm64-v8a/libappJni.so", false)
+                val arm64File = resourceFile("lib/arm64-v8a/libappJni.so", false)
                 if (arm64File.exists()) {
                     patchElfSymbols(arm64File, TARGET_SYMBOLS, ARM64_PATCH)
                 }
@@ -39,7 +40,7 @@ val nativeSignaturePatch =
 
             // Check armeabi-v7a
             try {
-                val arm32File = get("lib/armeabi-v7a/libappJni.so", false)
+                val arm32File = resourceFile("lib/armeabi-v7a/libappJni.so", false)
                 if (arm32File.exists()) {
                     patchElfSymbols(arm32File, TARGET_SYMBOLS, ARM32_PATCH)
                 }
